@@ -1,0 +1,54 @@
+<%layout("/layouts/boilerplate")%>
+    
+         <div class="row mt-3">
+     <div class="col-8 offset-2">
+        
+        <h2>Create a New Listing</h2>
+
+        <form method="post" action="/listings"  novalidate class="needs-validation" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="title" class="form-label">Title</label>
+                <input placeholder="Enter title" name="listing[title]" type="text" class="form-control" required>
+                <div class="invalid-feedback">Title should be valid.</div>
+                 <div class="valid-feedback">Looks good!</div>
+            </div>
+
+            <div class="mb-3">
+                 <label for="description" class="label-class">Description</label>
+                <textarea name="listing[description]" placeholder="Enter Description" class="form-control" required></textarea>
+                 <div class="invalid-feedback">Please enter a short Description.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="image" class="label-class">Upload Image</label>
+                <input name="listing[image]" type="file" class="form-control">
+            </div>
+            
+            <div class="row">
+            <div class="mb-3 col-md-5">
+                <label for="price" class="label-class">Price</label>
+                <input placeholder="Enter price" name="listing[price]" type="text" class="form-control" required>
+                 <div class="invalid-feedback">Price should be valid.</div>
+            </div>
+            
+            
+            <div class="mb-3 col-md-7">
+                <label for="country" class="label-class">Country</label>
+                <input placeholder="Enter country" name="listing[country]" type="text" class="form-control" required>
+                 <div class="invalid-feedback">Country should be valid.</div>
+            </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="location" class="label-class">Location</label>
+                <input placeholder="Enter location" name="listing[location]" type="text" class="form-control" required>
+                 <div class="invalid-feedback">Location should be valid.</div>
+            </div>
+            
+
+            <button class="btn btn-dark btn-color mt-3">Add</button>
+            
+        </form>
+        </div>
+        </div>
+    
